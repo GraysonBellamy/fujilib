@@ -39,6 +39,7 @@ nav = [
 ]
 
 [project.theme]
+custom_dir = "overrides"
 variant = "classic"
 features = [
     "content.code.copy",

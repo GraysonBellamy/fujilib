@@ -1,4 +1,5 @@
 ---
+seo_title: "fujilib: Python Driver for Fuji Electric ZP Gas Analyzers"
 description: Async Python driver for Fuji Electric ZP-series NDIR gas analyzers (ZPA, also sold as the CAI / ENVEA ZPA) over MODBUS RTU.
 ---
 
